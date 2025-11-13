@@ -1,0 +1,54 @@
+# Ignore node_modules (handled by Docker/pnpm)
+node_modules
+.pnpm-debug.log
+pnpm-lock.yaml # Uncomment this if you don’t want to use the lock file
+
+admin
+
+api/pnpm-lock.yaml
+web/pnpm-lock.yaml
+admin/pnpm-lock.yaml
+
+# Ignore logs
+logs
+*.log
+npm-debug.log*
+
+# Ignore build artifacts
+dist
+build
+
+
+
+# Ignore TypeScript cache and temp files
+*.tsbuildinfo
+
+# Ignore IDE/editor files
+.vscode
+.idea
+*.swp
+*.swo
+
+# Ignore OS-generated files
+.DS_Store
+Thumbs.db
+
+# Ignore Git files
+.git
+.gitignore
+
+# Ignore Docker-related files (optional)
+.dockerignore
+docker-compose.override.yml
+
+# Ignore test and coverage files
+coverage
+*.test.js
+*.test.ts
+*.spec.js
+*.spec.ts
+
+# Ignore local environment files
+.env
+.env.local
+.env.*.local
